@@ -1,0 +1,3192 @@
+{
+  "version": "1.0.0",
+  "source": "GGUF",
+  "rows": 1280,
+  "columns": 5120,
+  "format": "Q8_0",
+  "weightBytes": 6963200,
+  "cpu": "AMD RYZEN AI MAX\u002B 392 w/ Radeon 8060S",
+  "gpu": "AMD Radeon(TM) 8060S Graphics",
+  "cpuKernel": "AVX2 \u002B FMA",
+  "threads": 18,
+  "lanes": 256,
+  "settings": {
+    "adapterIndex": 0,
+    "threads": 0,
+    "searchRounds": 15,
+    "holdoutRounds": 51
+  },
+  "worstError": {
+    "maxAbsolute": 2.5151054022440333E-08,
+    "relativeL2": 4.5882710065052247E-07
+  },
+  "tuning": [
+    {
+      "kind": "threads",
+      "value": 1,
+      "medianMs": 0.9433
+    },
+    {
+      "kind": "threads",
+      "value": 6,
+      "medianMs": 0.2045
+    },
+    {
+      "kind": "threads",
+      "value": 12,
+      "medianMs": 0.1842
+    },
+    {
+      "kind": "threads",
+      "value": 18,
+      "medianMs": 0.1447
+    },
+    {
+      "kind": "threads",
+      "value": 24,
+      "medianMs": 0.1659
+    },
+    {
+      "kind": "lanes",
+      "value": 32,
+      "medianMs": 0.1299
+    },
+    {
+      "kind": "lanes",
+      "value": 64,
+      "medianMs": 0.1355
+    },
+    {
+      "kind": "lanes",
+      "value": 128,
+      "medianMs": 0.1212
+    },
+    {
+      "kind": "lanes",
+      "value": 256,
+      "medianMs": 0.1102
+    }
+  ],
+  "sweep": [
+    {
+      "cpuRows": 0,
+      "medianMs": 0.0989,
+      "p95Ms": 0.1303,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "cpuRows": 32,
+      "medianMs": 0.092,
+      "p95Ms": 0.1044,
+      "workerMs": 0.0229,
+      "shaderMs": 0.0184
+    },
+    {
+      "cpuRows": 64,
+      "medianMs": 0.0908,
+      "p95Ms": 0.158,
+      "workerMs": 0.0284,
+      "shaderMs": 0.0182
+    },
+    {
+      "cpuRows": 96,
+      "medianMs": 0.0915,
+      "p95Ms": 0.1275,
+      "workerMs": 0.0292,
+      "shaderMs": 0.0178
+    },
+    {
+      "cpuRows": 128,
+      "medianMs": 0.0934,
+      "p95Ms": 0.149,
+      "workerMs": 0.0376,
+      "shaderMs": 0.01752
+    },
+    {
+      "cpuRows": 160,
+      "medianMs": 0.0976,
+      "p95Ms": 0.1816,
+      "workerMs": 0.0498,
+      "shaderMs": 0.01668
+    },
+    {
+      "cpuRows": 192,
+      "medianMs": 0.098,
+      "p95Ms": 0.1637,
+      "workerMs": 0.0535,
+      "shaderMs": 0.0162
+    },
+    {
+      "cpuRows": 224,
+      "medianMs": 0.0981,
+      "p95Ms": 0.1593,
+      "workerMs": 0.0488,
+      "shaderMs": 0.01592
+    },
+    {
+      "cpuRows": 256,
+      "medianMs": 0.0963,
+      "p95Ms": 0.158,
+      "workerMs": 0.0422,
+      "shaderMs": 0.01564
+    },
+    {
+      "cpuRows": 384,
+      "medianMs": 0.1065,
+      "p95Ms": 0.1393,
+      "workerMs": 0.062,
+      "shaderMs": 0.01368
+    },
+    {
+      "cpuRows": 512,
+      "medianMs": 0.1149,
+      "p95Ms": 0.1777,
+      "workerMs": 0.0727,
+      "shaderMs": 0.0118
+    },
+    {
+      "cpuRows": 553,
+      "medianMs": 0.1233,
+      "p95Ms": 0.1855,
+      "workerMs": 0.0749,
+      "shaderMs": 0.0114
+    },
+    {
+      "cpuRows": 640,
+      "medianMs": 0.1181,
+      "p95Ms": 0.1689,
+      "workerMs": 0.0766,
+      "shaderMs": 0.00988
+    },
+    {
+      "cpuRows": 768,
+      "medianMs": 0.1353,
+      "p95Ms": 0.2141,
+      "workerMs": 0.0839,
+      "shaderMs": 0.00868
+    },
+    {
+      "cpuRows": 896,
+      "medianMs": 0.1419,
+      "p95Ms": 0.2337,
+      "workerMs": 0.0955,
+      "shaderMs": 0.00672
+    },
+    {
+      "cpuRows": 1024,
+      "medianMs": 0.1534,
+      "p95Ms": 0.262,
+      "workerMs": 0.1084,
+      "shaderMs": 0.0048
+    },
+    {
+      "cpuRows": 1152,
+      "medianMs": 0.17,
+      "p95Ms": 0.273,
+      "workerMs": 0.1197,
+      "shaderMs": 0.00248
+    },
+    {
+      "cpuRows": 1280,
+      "medianMs": 0.1391,
+      "p95Ms": 0.1601,
+      "workerMs": 0.1345,
+      "shaderMs": null
+    }
+  ],
+  "result": {
+    "cpu": {
+      "cpuRows": 1280,
+      "medianMs": 0.138,
+      "p95Ms": 0.1507,
+      "workerMs": 0.1333,
+      "shaderMs": null
+    },
+    "gpu": {
+      "cpuRows": 0,
+      "medianMs": 0.1003,
+      "p95Ms": 0.1479,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    "mixed": {
+      "cpuRows": 64,
+      "medianMs": 0.0969,
+      "p95Ms": 0.1575,
+      "workerMs": 0.0276,
+      "shaderMs": 0.01812
+    },
+    "speedup": 1.0350877192982457,
+    "lower": 0.9970238095238095,
+    "upper": 1.0679205851619646,
+    "recommendedCpuRows": 0,
+    "recommendation": "GPU",
+    "medianMs": 0.1003
+  },
+  "search": [
+    {
+      "round": 1,
+      "cpuRows": 553,
+      "wallMs": 0.1235,
+      "workerMs": 0.0651,
+      "shaderMs": 0.01136
+    },
+    {
+      "round": 1,
+      "cpuRows": 640,
+      "wallMs": 0.1334,
+      "workerMs": 0.0802,
+      "shaderMs": 0.00988
+    },
+    {
+      "round": 1,
+      "cpuRows": 96,
+      "wallMs": 0.095,
+      "workerMs": 0.0285,
+      "shaderMs": 0.01796
+    },
+    {
+      "round": 1,
+      "cpuRows": 1280,
+      "wallMs": 0.1387,
+      "workerMs": 0.1341,
+      "shaderMs": null
+    },
+    {
+      "round": 1,
+      "cpuRows": 1152,
+      "wallMs": 0.1651,
+      "workerMs": 0.1168,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 1,
+      "cpuRows": 896,
+      "wallMs": 0.1373,
+      "workerMs": 0.0929,
+      "shaderMs": 0.0068
+    },
+    {
+      "round": 1,
+      "cpuRows": 192,
+      "wallMs": 0.0963,
+      "workerMs": 0.04,
+      "shaderMs": 0.01616
+    },
+    {
+      "round": 1,
+      "cpuRows": 1024,
+      "wallMs": 0.1498,
+      "workerMs": 0.1076,
+      "shaderMs": 0.00472
+    },
+    {
+      "round": 1,
+      "cpuRows": 64,
+      "wallMs": 0.158,
+      "workerMs": 0.0358,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 1,
+      "cpuRows": 768,
+      "wallMs": 0.1911,
+      "workerMs": 0.0936,
+      "shaderMs": 0.00868
+    },
+    {
+      "round": 1,
+      "cpuRows": 512,
+      "wallMs": 0.1777,
+      "workerMs": 0.0903,
+      "shaderMs": 0.01184
+    },
+    {
+      "round": 1,
+      "cpuRows": 384,
+      "wallMs": 0.1278,
+      "workerMs": 0.0514,
+      "shaderMs": 0.01372
+    },
+    {
+      "round": 1,
+      "cpuRows": 224,
+      "wallMs": 0.1248,
+      "workerMs": 0.0599,
+      "shaderMs": 0.0158
+    },
+    {
+      "round": 1,
+      "cpuRows": 128,
+      "wallMs": 0.1057,
+      "workerMs": 0.0536,
+      "shaderMs": 0.0174
+    },
+    {
+      "round": 1,
+      "cpuRows": 160,
+      "wallMs": 0.0943,
+      "workerMs": 0.0495,
+      "shaderMs": 0.01672
+    },
+    {
+      "round": 1,
+      "cpuRows": 0,
+      "wallMs": 0.1004,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 1,
+      "cpuRows": 32,
+      "wallMs": 0.0927,
+      "workerMs": 0.024,
+      "shaderMs": 0.01848
+    },
+    {
+      "round": 1,
+      "cpuRows": 256,
+      "wallMs": 0.0863,
+      "workerMs": 0.0426,
+      "shaderMs": 0.01548
+    },
+    {
+      "round": 2,
+      "cpuRows": 224,
+      "wallMs": 0.0852,
+      "workerMs": 0.0389,
+      "shaderMs": 0.01596
+    },
+    {
+      "round": 2,
+      "cpuRows": 384,
+      "wallMs": 0.1046,
+      "workerMs": 0.0639,
+      "shaderMs": 0.01364
+    },
+    {
+      "round": 2,
+      "cpuRows": 1280,
+      "wallMs": 0.1397,
+      "workerMs": 0.1352,
+      "shaderMs": null
+    },
+    {
+      "round": 2,
+      "cpuRows": 553,
+      "wallMs": 0.1855,
+      "workerMs": 0.063,
+      "shaderMs": 0.0114
+    },
+    {
+      "round": 2,
+      "cpuRows": 32,
+      "wallMs": 0.0942,
+      "workerMs": 0.0215,
+      "shaderMs": 0.0184
+    },
+    {
+      "round": 2,
+      "cpuRows": 256,
+      "wallMs": 0.1016,
+      "workerMs": 0.059,
+      "shaderMs": 0.0154
+    },
+    {
+      "round": 2,
+      "cpuRows": 768,
+      "wallMs": 0.1282,
+      "workerMs": 0.0839,
+      "shaderMs": 0.0086
+    },
+    {
+      "round": 2,
+      "cpuRows": 1152,
+      "wallMs": 0.1758,
+      "workerMs": 0.1185,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 2,
+      "cpuRows": 160,
+      "wallMs": 0.09,
+      "workerMs": 0.0359,
+      "shaderMs": 0.0166
+    },
+    {
+      "round": 2,
+      "cpuRows": 64,
+      "wallMs": 0.0925,
+      "workerMs": 0.0287,
+      "shaderMs": 0.0248
+    },
+    {
+      "round": 2,
+      "cpuRows": 1024,
+      "wallMs": 0.1534,
+      "workerMs": 0.1084,
+      "shaderMs": 0.0048
+    },
+    {
+      "round": 2,
+      "cpuRows": 128,
+      "wallMs": 0.0976,
+      "workerMs": 0.0537,
+      "shaderMs": 0.01748
+    },
+    {
+      "round": 2,
+      "cpuRows": 96,
+      "wallMs": 0.0859,
+      "workerMs": 0.029,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 2,
+      "cpuRows": 896,
+      "wallMs": 0.1433,
+      "workerMs": 0.1001,
+      "shaderMs": 0.00696
+    },
+    {
+      "round": 2,
+      "cpuRows": 640,
+      "wallMs": 0.118,
+      "workerMs": 0.0751,
+      "shaderMs": 0.00996
+    },
+    {
+      "round": 2,
+      "cpuRows": 512,
+      "wallMs": 0.1149,
+      "workerMs": 0.0723,
+      "shaderMs": 0.01184
+    },
+    {
+      "round": 2,
+      "cpuRows": 0,
+      "wallMs": 0.0985,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 2,
+      "cpuRows": 192,
+      "wallMs": 0.0981,
+      "workerMs": 0.0562,
+      "shaderMs": 0.0162
+    },
+    {
+      "round": 3,
+      "cpuRows": 256,
+      "wallMs": 0.0963,
+      "workerMs": 0.0372,
+      "shaderMs": 0.0156
+    },
+    {
+      "round": 3,
+      "cpuRows": 1280,
+      "wallMs": 0.14,
+      "workerMs": 0.1353,
+      "shaderMs": null
+    },
+    {
+      "round": 3,
+      "cpuRows": 896,
+      "wallMs": 0.1479,
+      "workerMs": 0.0985,
+      "shaderMs": 0.00688
+    },
+    {
+      "round": 3,
+      "cpuRows": 128,
+      "wallMs": 0.0961,
+      "workerMs": 0.0496,
+      "shaderMs": 0.01756
+    },
+    {
+      "round": 3,
+      "cpuRows": 512,
+      "wallMs": 0.1031,
+      "workerMs": 0.0616,
+      "shaderMs": 0.01184
+    },
+    {
+      "round": 3,
+      "cpuRows": 1152,
+      "wallMs": 0.1681,
+      "workerMs": 0.1211,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 3,
+      "cpuRows": 768,
+      "wallMs": 0.1439,
+      "workerMs": 0.0831,
+      "shaderMs": 0.00868
+    },
+    {
+      "round": 3,
+      "cpuRows": 1024,
+      "wallMs": 0.1532,
+      "workerMs": 0.1064,
+      "shaderMs": 0.00508
+    },
+    {
+      "round": 3,
+      "cpuRows": 160,
+      "wallMs": 0.1041,
+      "workerMs": 0.0509,
+      "shaderMs": 0.01696
+    },
+    {
+      "round": 3,
+      "cpuRows": 224,
+      "wallMs": 0.0861,
+      "workerMs": 0.0374,
+      "shaderMs": 0.01592
+    },
+    {
+      "round": 3,
+      "cpuRows": 32,
+      "wallMs": 0.0853,
+      "workerMs": 0.0225,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 3,
+      "cpuRows": 384,
+      "wallMs": 0.1073,
+      "workerMs": 0.0635,
+      "shaderMs": 0.01368
+    },
+    {
+      "round": 3,
+      "cpuRows": 64,
+      "wallMs": 0.0895,
+      "workerMs": 0.0252,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 3,
+      "cpuRows": 96,
+      "wallMs": 0.0907,
+      "workerMs": 0.0286,
+      "shaderMs": 0.01772
+    },
+    {
+      "round": 3,
+      "cpuRows": 553,
+      "wallMs": 0.116,
+      "workerMs": 0.0749,
+      "shaderMs": 0.0114
+    },
+    {
+      "round": 3,
+      "cpuRows": 192,
+      "wallMs": 0.098,
+      "workerMs": 0.0538,
+      "shaderMs": 0.0162
+    },
+    {
+      "round": 3,
+      "cpuRows": 0,
+      "wallMs": 0.1047,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 3,
+      "cpuRows": 640,
+      "wallMs": 0.1153,
+      "workerMs": 0.0722,
+      "shaderMs": 0.01004
+    },
+    {
+      "round": 4,
+      "cpuRows": 384,
+      "wallMs": 0.102,
+      "workerMs": 0.0613,
+      "shaderMs": 0.01376
+    },
+    {
+      "round": 4,
+      "cpuRows": 128,
+      "wallMs": 0.0885,
+      "workerMs": 0.0527,
+      "shaderMs": 0.01744
+    },
+    {
+      "round": 4,
+      "cpuRows": 64,
+      "wallMs": 0.0837,
+      "workerMs": 0.0276,
+      "shaderMs": 0.01808
+    },
+    {
+      "round": 4,
+      "cpuRows": 224,
+      "wallMs": 0.0938,
+      "workerMs": 0.0556,
+      "shaderMs": 0.01616
+    },
+    {
+      "round": 4,
+      "cpuRows": 553,
+      "wallMs": 0.1164,
+      "workerMs": 0.0768,
+      "shaderMs": 0.01156
+    },
+    {
+      "round": 4,
+      "cpuRows": 512,
+      "wallMs": 0.1744,
+      "workerMs": 0.135,
+      "shaderMs": 0.01172
+    },
+    {
+      "round": 4,
+      "cpuRows": 192,
+      "wallMs": 0.123,
+      "workerMs": 0.0468,
+      "shaderMs": 0.01632
+    },
+    {
+      "round": 4,
+      "cpuRows": 160,
+      "wallMs": 0.1816,
+      "workerMs": 0.0361,
+      "shaderMs": 0.0166
+    },
+    {
+      "round": 4,
+      "cpuRows": 32,
+      "wallMs": 0.1044,
+      "workerMs": 0.0229,
+      "shaderMs": 0.0184
+    },
+    {
+      "round": 4,
+      "cpuRows": 1280,
+      "wallMs": 0.1358,
+      "workerMs": 0.1283,
+      "shaderMs": null
+    },
+    {
+      "round": 4,
+      "cpuRows": 256,
+      "wallMs": 0.1396,
+      "workerMs": 0.054,
+      "shaderMs": 0.0154
+    },
+    {
+      "round": 4,
+      "cpuRows": 1152,
+      "wallMs": 0.17,
+      "workerMs": 0.1188,
+      "shaderMs": 0.00256
+    },
+    {
+      "round": 4,
+      "cpuRows": 0,
+      "wallMs": 0.0946,
+      "workerMs": null,
+      "shaderMs": 0.01884
+    },
+    {
+      "round": 4,
+      "cpuRows": 768,
+      "wallMs": 0.135,
+      "workerMs": 0.0832,
+      "shaderMs": 0.00872
+    },
+    {
+      "round": 4,
+      "cpuRows": 1024,
+      "wallMs": 0.1595,
+      "workerMs": 0.1073,
+      "shaderMs": 0.0048
+    },
+    {
+      "round": 4,
+      "cpuRows": 640,
+      "wallMs": 0.1181,
+      "workerMs": 0.0709,
+      "shaderMs": 0.00992
+    },
+    {
+      "round": 4,
+      "cpuRows": 896,
+      "wallMs": 0.1439,
+      "workerMs": 0.0937,
+      "shaderMs": 0.00672
+    },
+    {
+      "round": 4,
+      "cpuRows": 96,
+      "wallMs": 0.0954,
+      "workerMs": 0.0292,
+      "shaderMs": 0.01772
+    },
+    {
+      "round": 5,
+      "cpuRows": 160,
+      "wallMs": 0.0896,
+      "workerMs": 0.0493,
+      "shaderMs": 0.01664
+    },
+    {
+      "round": 5,
+      "cpuRows": 64,
+      "wallMs": 0.0851,
+      "workerMs": 0.0292,
+      "shaderMs": 0.01812
+    },
+    {
+      "round": 5,
+      "cpuRows": 0,
+      "wallMs": 0.0959,
+      "workerMs": null,
+      "shaderMs": 0.01908
+    },
+    {
+      "round": 5,
+      "cpuRows": 1280,
+      "wallMs": 0.1375,
+      "workerMs": 0.1328,
+      "shaderMs": null
+    },
+    {
+      "round": 5,
+      "cpuRows": 896,
+      "wallMs": 0.2337,
+      "workerMs": 0.1339,
+      "shaderMs": 0.0066
+    },
+    {
+      "round": 5,
+      "cpuRows": 256,
+      "wallMs": 0.148,
+      "workerMs": 0.0549,
+      "shaderMs": 0.01572
+    },
+    {
+      "round": 5,
+      "cpuRows": 192,
+      "wallMs": 0.1319,
+      "workerMs": 0.055,
+      "shaderMs": 0.01612
+    },
+    {
+      "round": 5,
+      "cpuRows": 512,
+      "wallMs": 0.1172,
+      "workerMs": 0.0634,
+      "shaderMs": 0.01192
+    },
+    {
+      "round": 5,
+      "cpuRows": 553,
+      "wallMs": 0.1202,
+      "workerMs": 0.078,
+      "shaderMs": 0.01148
+    },
+    {
+      "round": 5,
+      "cpuRows": 32,
+      "wallMs": 0.0865,
+      "workerMs": 0.0247,
+      "shaderMs": 0.01864
+    },
+    {
+      "round": 5,
+      "cpuRows": 1024,
+      "wallMs": 0.1482,
+      "workerMs": 0.1045,
+      "shaderMs": 0.00488
+    },
+    {
+      "round": 5,
+      "cpuRows": 384,
+      "wallMs": 0.1393,
+      "workerMs": 0.0657,
+      "shaderMs": 0.01364
+    },
+    {
+      "round": 5,
+      "cpuRows": 128,
+      "wallMs": 0.0883,
+      "workerMs": 0.0319,
+      "shaderMs": 0.01752
+    },
+    {
+      "round": 5,
+      "cpuRows": 768,
+      "wallMs": 0.1255,
+      "workerMs": 0.082,
+      "shaderMs": 0.00868
+    },
+    {
+      "round": 5,
+      "cpuRows": 640,
+      "wallMs": 0.127,
+      "workerMs": 0.0776,
+      "shaderMs": 0.00996
+    },
+    {
+      "round": 5,
+      "cpuRows": 224,
+      "wallMs": 0.1087,
+      "workerMs": 0.0559,
+      "shaderMs": 0.01592
+    },
+    {
+      "round": 5,
+      "cpuRows": 96,
+      "wallMs": 0.0869,
+      "workerMs": 0.0291,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 5,
+      "cpuRows": 1152,
+      "wallMs": 0.1621,
+      "workerMs": 0.1162,
+      "shaderMs": 0.0024
+    },
+    {
+      "round": 6,
+      "cpuRows": 256,
+      "wallMs": 0.0881,
+      "workerMs": 0.0359,
+      "shaderMs": 0.01564
+    },
+    {
+      "round": 6,
+      "cpuRows": 640,
+      "wallMs": 0.1278,
+      "workerMs": 0.0784,
+      "shaderMs": 0.00988
+    },
+    {
+      "round": 6,
+      "cpuRows": 768,
+      "wallMs": 0.1257,
+      "workerMs": 0.0819,
+      "shaderMs": 0.00864
+    },
+    {
+      "round": 6,
+      "cpuRows": 128,
+      "wallMs": 0.0934,
+      "workerMs": 0.0514,
+      "shaderMs": 0.01756
+    },
+    {
+      "round": 6,
+      "cpuRows": 384,
+      "wallMs": 0.1055,
+      "workerMs": 0.0622,
+      "shaderMs": 0.01364
+    },
+    {
+      "round": 6,
+      "cpuRows": 1024,
+      "wallMs": 0.1496,
+      "workerMs": 0.1056,
+      "shaderMs": 0.00484
+    },
+    {
+      "round": 6,
+      "cpuRows": 96,
+      "wallMs": 0.0916,
+      "workerMs": 0.0289,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 6,
+      "cpuRows": 896,
+      "wallMs": 0.1399,
+      "workerMs": 0.0971,
+      "shaderMs": 0.0068
+    },
+    {
+      "round": 6,
+      "cpuRows": 0,
+      "wallMs": 0.0936,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 6,
+      "cpuRows": 160,
+      "wallMs": 0.0959,
+      "workerMs": 0.0555,
+      "shaderMs": 0.01688
+    },
+    {
+      "round": 6,
+      "cpuRows": 192,
+      "wallMs": 0.101,
+      "workerMs": 0.054,
+      "shaderMs": 0.01624
+    },
+    {
+      "round": 6,
+      "cpuRows": 32,
+      "wallMs": 0.086,
+      "workerMs": 0.0229,
+      "shaderMs": 0.01848
+    },
+    {
+      "round": 6,
+      "cpuRows": 553,
+      "wallMs": 0.1162,
+      "workerMs": 0.0731,
+      "shaderMs": 0.0154
+    },
+    {
+      "round": 6,
+      "cpuRows": 224,
+      "wallMs": 0.0878,
+      "workerMs": 0.0338,
+      "shaderMs": 0.0156
+    },
+    {
+      "round": 6,
+      "cpuRows": 512,
+      "wallMs": 0.1092,
+      "workerMs": 0.0714,
+      "shaderMs": 0.01172
+    },
+    {
+      "round": 6,
+      "cpuRows": 64,
+      "wallMs": 0.0886,
+      "workerMs": 0.0284,
+      "shaderMs": 0.01844
+    },
+    {
+      "round": 6,
+      "cpuRows": 1280,
+      "wallMs": 0.14,
+      "workerMs": 0.1345,
+      "shaderMs": null
+    },
+    {
+      "round": 6,
+      "cpuRows": 1152,
+      "wallMs": 0.273,
+      "workerMs": 0.1228,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 7,
+      "cpuRows": 768,
+      "wallMs": 0.2141,
+      "workerMs": 0.1132,
+      "shaderMs": 0.00872
+    },
+    {
+      "round": 7,
+      "cpuRows": 0,
+      "wallMs": 0.1303,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 7,
+      "cpuRows": 96,
+      "wallMs": 0.099,
+      "workerMs": 0.0528,
+      "shaderMs": 0.01784
+    },
+    {
+      "round": 7,
+      "cpuRows": 224,
+      "wallMs": 0.1013,
+      "workerMs": 0.058,
+      "shaderMs": 0.01584
+    },
+    {
+      "round": 7,
+      "cpuRows": 512,
+      "wallMs": 0.1137,
+      "workerMs": 0.0731,
+      "shaderMs": 0.01164
+    },
+    {
+      "round": 7,
+      "cpuRows": 384,
+      "wallMs": 0.1018,
+      "workerMs": 0.0614,
+      "shaderMs": 0.01376
+    },
+    {
+      "round": 7,
+      "cpuRows": 128,
+      "wallMs": 0.0853,
+      "workerMs": 0.0359,
+      "shaderMs": 0.01752
+    },
+    {
+      "round": 7,
+      "cpuRows": 640,
+      "wallMs": 0.1689,
+      "workerMs": 0.087,
+      "shaderMs": 0.00976
+    },
+    {
+      "round": 7,
+      "cpuRows": 1280,
+      "wallMs": 0.1412,
+      "workerMs": 0.1361,
+      "shaderMs": null
+    },
+    {
+      "round": 7,
+      "cpuRows": 1152,
+      "wallMs": 0.1728,
+      "workerMs": 0.1183,
+      "shaderMs": 0.00332
+    },
+    {
+      "round": 7,
+      "cpuRows": 32,
+      "wallMs": 0.0992,
+      "workerMs": 0.0261,
+      "shaderMs": 0.01848
+    },
+    {
+      "round": 7,
+      "cpuRows": 64,
+      "wallMs": 0.0867,
+      "workerMs": 0.0269,
+      "shaderMs": 0.01788
+    },
+    {
+      "round": 7,
+      "cpuRows": 256,
+      "wallMs": 0.0991,
+      "workerMs": 0.0584,
+      "shaderMs": 0.01568
+    },
+    {
+      "round": 7,
+      "cpuRows": 553,
+      "wallMs": 0.1239,
+      "workerMs": 0.0786,
+      "shaderMs": 0.01124
+    },
+    {
+      "round": 7,
+      "cpuRows": 160,
+      "wallMs": 0.0902,
+      "workerMs": 0.0536,
+      "shaderMs": 0.01676
+    },
+    {
+      "round": 7,
+      "cpuRows": 192,
+      "wallMs": 0.0949,
+      "workerMs": 0.055,
+      "shaderMs": 0.01628
+    },
+    {
+      "round": 7,
+      "cpuRows": 1024,
+      "wallMs": 0.1773,
+      "workerMs": 0.1158,
+      "shaderMs": 0.0048
+    },
+    {
+      "round": 7,
+      "cpuRows": 896,
+      "wallMs": 0.1569,
+      "workerMs": 0.0953,
+      "shaderMs": 0.00656
+    },
+    {
+      "round": 8,
+      "cpuRows": 384,
+      "wallMs": 0.1159,
+      "workerMs": 0.0631,
+      "shaderMs": 0.01364
+    },
+    {
+      "round": 8,
+      "cpuRows": 640,
+      "wallMs": 0.1143,
+      "workerMs": 0.0711,
+      "shaderMs": 0.00976
+    },
+    {
+      "round": 8,
+      "cpuRows": 768,
+      "wallMs": 0.1319,
+      "workerMs": 0.0839,
+      "shaderMs": 0.0086
+    },
+    {
+      "round": 8,
+      "cpuRows": 192,
+      "wallMs": 0.0973,
+      "workerMs": 0.0535,
+      "shaderMs": 0.01624
+    },
+    {
+      "round": 8,
+      "cpuRows": 224,
+      "wallMs": 0.0981,
+      "workerMs": 0.0576,
+      "shaderMs": 0.01584
+    },
+    {
+      "round": 8,
+      "cpuRows": 553,
+      "wallMs": 0.1194,
+      "workerMs": 0.0797,
+      "shaderMs": 0.0112
+    },
+    {
+      "round": 8,
+      "cpuRows": 512,
+      "wallMs": 0.1015,
+      "workerMs": 0.0619,
+      "shaderMs": 0.01172
+    },
+    {
+      "round": 8,
+      "cpuRows": 0,
+      "wallMs": 0.0972,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 8,
+      "cpuRows": 32,
+      "wallMs": 0.103,
+      "workerMs": 0.0228,
+      "shaderMs": 0.0184
+    },
+    {
+      "round": 8,
+      "cpuRows": 64,
+      "wallMs": 0.094,
+      "workerMs": 0.052,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 8,
+      "cpuRows": 1152,
+      "wallMs": 0.1627,
+      "workerMs": 0.1175,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 8,
+      "cpuRows": 160,
+      "wallMs": 0.1061,
+      "workerMs": 0.0552,
+      "shaderMs": 0.0166
+    },
+    {
+      "round": 8,
+      "cpuRows": 128,
+      "wallMs": 0.0908,
+      "workerMs": 0.049,
+      "shaderMs": 0.0174
+    },
+    {
+      "round": 8,
+      "cpuRows": 1280,
+      "wallMs": 0.1402,
+      "workerMs": 0.1351,
+      "shaderMs": null
+    },
+    {
+      "round": 8,
+      "cpuRows": 96,
+      "wallMs": 0.0949,
+      "workerMs": 0.0277,
+      "shaderMs": 0.01764
+    },
+    {
+      "round": 8,
+      "cpuRows": 256,
+      "wallMs": 0.1029,
+      "workerMs": 0.0587,
+      "shaderMs": 0.0154
+    },
+    {
+      "round": 8,
+      "cpuRows": 896,
+      "wallMs": 0.1356,
+      "workerMs": 0.0928,
+      "shaderMs": 0.00672
+    },
+    {
+      "round": 8,
+      "cpuRows": 1024,
+      "wallMs": 0.1547,
+      "workerMs": 0.1104,
+      "shaderMs": 0.00476
+    },
+    {
+      "round": 9,
+      "cpuRows": 896,
+      "wallMs": 0.1413,
+      "workerMs": 0.0946,
+      "shaderMs": 0.00672
+    },
+    {
+      "round": 9,
+      "cpuRows": 384,
+      "wallMs": 0.1063,
+      "workerMs": 0.0617,
+      "shaderMs": 0.01392
+    },
+    {
+      "round": 9,
+      "cpuRows": 192,
+      "wallMs": 0.0952,
+      "workerMs": 0.0532,
+      "shaderMs": 0.0162
+    },
+    {
+      "round": 9,
+      "cpuRows": 512,
+      "wallMs": 0.1138,
+      "workerMs": 0.0739,
+      "shaderMs": 0.01172
+    },
+    {
+      "round": 9,
+      "cpuRows": 160,
+      "wallMs": 0.0842,
+      "workerMs": 0.0352,
+      "shaderMs": 0.01672
+    },
+    {
+      "round": 9,
+      "cpuRows": 553,
+      "wallMs": 0.1195,
+      "workerMs": 0.0737,
+      "shaderMs": 0.0116
+    },
+    {
+      "round": 9,
+      "cpuRows": 0,
+      "wallMs": 0.0991,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 9,
+      "cpuRows": 128,
+      "wallMs": 0.1131,
+      "workerMs": 0.034,
+      "shaderMs": 0.01756
+    },
+    {
+      "round": 9,
+      "cpuRows": 96,
+      "wallMs": 0.0858,
+      "workerMs": 0.029,
+      "shaderMs": 0.01768
+    },
+    {
+      "round": 9,
+      "cpuRows": 1280,
+      "wallMs": 0.1385,
+      "workerMs": 0.1336,
+      "shaderMs": null
+    },
+    {
+      "round": 9,
+      "cpuRows": 256,
+      "wallMs": 0.0985,
+      "workerMs": 0.0372,
+      "shaderMs": 0.0156
+    },
+    {
+      "round": 9,
+      "cpuRows": 640,
+      "wallMs": 0.1164,
+      "workerMs": 0.0719,
+      "shaderMs": 0.01004
+    },
+    {
+      "round": 9,
+      "cpuRows": 32,
+      "wallMs": 0.092,
+      "workerMs": 0.0229,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 9,
+      "cpuRows": 64,
+      "wallMs": 0.0849,
+      "workerMs": 0.0277,
+      "shaderMs": 0.01796
+    },
+    {
+      "round": 9,
+      "cpuRows": 1024,
+      "wallMs": 0.1506,
+      "workerMs": 0.1137,
+      "shaderMs": 0.0048
+    },
+    {
+      "round": 9,
+      "cpuRows": 768,
+      "wallMs": 0.173,
+      "workerMs": 0.1186,
+      "shaderMs": 0.0086
+    },
+    {
+      "round": 9,
+      "cpuRows": 224,
+      "wallMs": 0.1593,
+      "workerMs": 0.0657,
+      "shaderMs": 0.0158
+    },
+    {
+      "round": 9,
+      "cpuRows": 1152,
+      "wallMs": 0.2231,
+      "workerMs": 0.1433,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 10,
+      "cpuRows": 553,
+      "wallMs": 0.1339,
+      "workerMs": 0.0757,
+      "shaderMs": 0.01144
+    },
+    {
+      "round": 10,
+      "cpuRows": 160,
+      "wallMs": 0.1026,
+      "workerMs": 0.0498,
+      "shaderMs": 0.0166
+    },
+    {
+      "round": 10,
+      "cpuRows": 384,
+      "wallMs": 0.1081,
+      "workerMs": 0.062,
+      "shaderMs": 0.01364
+    },
+    {
+      "round": 10,
+      "cpuRows": 96,
+      "wallMs": 0.1012,
+      "workerMs": 0.0488,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 10,
+      "cpuRows": 512,
+      "wallMs": 0.1158,
+      "workerMs": 0.073,
+      "shaderMs": 0.0116
+    },
+    {
+      "round": 10,
+      "cpuRows": 1024,
+      "wallMs": 0.1488,
+      "workerMs": 0.1057,
+      "shaderMs": 0.0048
+    },
+    {
+      "round": 10,
+      "cpuRows": 640,
+      "wallMs": 0.1196,
+      "workerMs": 0.072,
+      "shaderMs": 0.00984
+    },
+    {
+      "round": 10,
+      "cpuRows": 896,
+      "wallMs": 0.1419,
+      "workerMs": 0.0966,
+      "shaderMs": 0.00676
+    },
+    {
+      "round": 10,
+      "cpuRows": 32,
+      "wallMs": 0.0947,
+      "workerMs": 0.0241,
+      "shaderMs": 0.01848
+    },
+    {
+      "round": 10,
+      "cpuRows": 64,
+      "wallMs": 0.0934,
+      "workerMs": 0.0529,
+      "shaderMs": 0.018
+    },
+    {
+      "round": 10,
+      "cpuRows": 1280,
+      "wallMs": 0.1395,
+      "workerMs": 0.1346,
+      "shaderMs": null
+    },
+    {
+      "round": 10,
+      "cpuRows": 768,
+      "wallMs": 0.1363,
+      "workerMs": 0.0823,
+      "shaderMs": 0.0086
+    },
+    {
+      "round": 10,
+      "cpuRows": 256,
+      "wallMs": 0.0917,
+      "workerMs": 0.0468,
+      "shaderMs": 0.01576
+    },
+    {
+      "round": 10,
+      "cpuRows": 224,
+      "wallMs": 0.0991,
+      "workerMs": 0.038,
+      "shaderMs": 0.0224
+    },
+    {
+      "round": 10,
+      "cpuRows": 128,
+      "wallMs": 0.0861,
+      "workerMs": 0.0332,
+      "shaderMs": 0.01752
+    },
+    {
+      "round": 10,
+      "cpuRows": 192,
+      "wallMs": 0.0847,
+      "workerMs": 0.0337,
+      "shaderMs": 0.01616
+    },
+    {
+      "round": 10,
+      "cpuRows": 0,
+      "wallMs": 0.0993,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 10,
+      "cpuRows": 1152,
+      "wallMs": 0.1676,
+      "workerMs": 0.1228,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 11,
+      "cpuRows": 160,
+      "wallMs": 0.088,
+      "workerMs": 0.0346,
+      "shaderMs": 0.0166
+    },
+    {
+      "round": 11,
+      "cpuRows": 1152,
+      "wallMs": 0.1672,
+      "workerMs": 0.1225,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 11,
+      "cpuRows": 553,
+      "wallMs": 0.1233,
+      "workerMs": 0.0731,
+      "shaderMs": 0.01148
+    },
+    {
+      "round": 11,
+      "cpuRows": 256,
+      "wallMs": 0.0937,
+      "workerMs": 0.0374,
+      "shaderMs": 0.01564
+    },
+    {
+      "round": 11,
+      "cpuRows": 128,
+      "wallMs": 0.0896,
+      "workerMs": 0.0523,
+      "shaderMs": 0.0176
+    },
+    {
+      "round": 11,
+      "cpuRows": 64,
+      "wallMs": 0.0941,
+      "workerMs": 0.0283,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 11,
+      "cpuRows": 896,
+      "wallMs": 0.1383,
+      "workerMs": 0.0955,
+      "shaderMs": 0.00672
+    },
+    {
+      "round": 11,
+      "cpuRows": 1280,
+      "wallMs": 0.1391,
+      "workerMs": 0.1345,
+      "shaderMs": null
+    },
+    {
+      "round": 11,
+      "cpuRows": 1024,
+      "wallMs": 0.1569,
+      "workerMs": 0.1045,
+      "shaderMs": 0.00492
+    },
+    {
+      "round": 11,
+      "cpuRows": 640,
+      "wallMs": 0.1285,
+      "workerMs": 0.0794,
+      "shaderMs": 0.00988
+    },
+    {
+      "round": 11,
+      "cpuRows": 32,
+      "wallMs": 0.092,
+      "workerMs": 0.0228,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 11,
+      "cpuRows": 96,
+      "wallMs": 0.0871,
+      "workerMs": 0.0303,
+      "shaderMs": 0.01788
+    },
+    {
+      "round": 11,
+      "cpuRows": 384,
+      "wallMs": 0.0975,
+      "workerMs": 0.0584,
+      "shaderMs": 0.01996
+    },
+    {
+      "round": 11,
+      "cpuRows": 224,
+      "wallMs": 0.1316,
+      "workerMs": 0.0488,
+      "shaderMs": 0.01584
+    },
+    {
+      "round": 11,
+      "cpuRows": 512,
+      "wallMs": 0.1159,
+      "workerMs": 0.073,
+      "shaderMs": 0.01164
+    },
+    {
+      "round": 11,
+      "cpuRows": 768,
+      "wallMs": 0.1251,
+      "workerMs": 0.0816,
+      "shaderMs": 0.00872
+    },
+    {
+      "round": 11,
+      "cpuRows": 0,
+      "wallMs": 0.0969,
+      "workerMs": null,
+      "shaderMs": 0.019
+    },
+    {
+      "round": 11,
+      "cpuRows": 192,
+      "wallMs": 0.0843,
+      "workerMs": 0.0365,
+      "shaderMs": 0.01624
+    },
+    {
+      "round": 12,
+      "cpuRows": 0,
+      "wallMs": 0.0997,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 12,
+      "cpuRows": 768,
+      "wallMs": 0.1456,
+      "workerMs": 0.0934,
+      "shaderMs": 0.00864
+    },
+    {
+      "round": 12,
+      "cpuRows": 160,
+      "wallMs": 0.1341,
+      "workerMs": 0.0565,
+      "shaderMs": 0.01668
+    },
+    {
+      "round": 12,
+      "cpuRows": 32,
+      "wallMs": 0.0878,
+      "workerMs": 0.0264,
+      "shaderMs": 0.0184
+    },
+    {
+      "round": 12,
+      "cpuRows": 224,
+      "wallMs": 0.1057,
+      "workerMs": 0.0475,
+      "shaderMs": 0.01612
+    },
+    {
+      "round": 12,
+      "cpuRows": 1280,
+      "wallMs": 0.1601,
+      "workerMs": 0.1505,
+      "shaderMs": null
+    },
+    {
+      "round": 12,
+      "cpuRows": 128,
+      "wallMs": 0.149,
+      "workerMs": 0.0376,
+      "shaderMs": 0.01748
+    },
+    {
+      "round": 12,
+      "cpuRows": 384,
+      "wallMs": 0.1121,
+      "workerMs": 0.0519,
+      "shaderMs": 0.01368
+    },
+    {
+      "round": 12,
+      "cpuRows": 1024,
+      "wallMs": 0.1532,
+      "workerMs": 0.1088,
+      "shaderMs": 0.00488
+    },
+    {
+      "round": 12,
+      "cpuRows": 896,
+      "wallMs": 0.2178,
+      "workerMs": 0.1655,
+      "shaderMs": 0.00672
+    },
+    {
+      "round": 12,
+      "cpuRows": 1152,
+      "wallMs": 0.2268,
+      "workerMs": 0.1281,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 12,
+      "cpuRows": 192,
+      "wallMs": 0.1318,
+      "workerMs": 0.064,
+      "shaderMs": 0.01604
+    },
+    {
+      "round": 12,
+      "cpuRows": 512,
+      "wallMs": 0.1234,
+      "workerMs": 0.0744,
+      "shaderMs": 0.0118
+    },
+    {
+      "round": 12,
+      "cpuRows": 553,
+      "wallMs": 0.1587,
+      "workerMs": 0.0842,
+      "shaderMs": 0.01132
+    },
+    {
+      "round": 12,
+      "cpuRows": 256,
+      "wallMs": 0.0935,
+      "workerMs": 0.0361,
+      "shaderMs": 0.01604
+    },
+    {
+      "round": 12,
+      "cpuRows": 64,
+      "wallMs": 0.0908,
+      "workerMs": 0.0264,
+      "shaderMs": 0.01824
+    },
+    {
+      "round": 12,
+      "cpuRows": 96,
+      "wallMs": 0.0855,
+      "workerMs": 0.0299,
+      "shaderMs": 0.01792
+    },
+    {
+      "round": 12,
+      "cpuRows": 640,
+      "wallMs": 0.1164,
+      "workerMs": 0.0762,
+      "shaderMs": 0.00992
+    },
+    {
+      "round": 13,
+      "cpuRows": 0,
+      "wallMs": 0.0989,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 13,
+      "cpuRows": 768,
+      "wallMs": 0.1353,
+      "workerMs": 0.0846,
+      "shaderMs": 0.00868
+    },
+    {
+      "round": 13,
+      "cpuRows": 553,
+      "wallMs": 0.1112,
+      "workerMs": 0.0671,
+      "shaderMs": 0.01156
+    },
+    {
+      "round": 13,
+      "cpuRows": 64,
+      "wallMs": 0.0871,
+      "workerMs": 0.0287,
+      "shaderMs": 0.0184
+    },
+    {
+      "round": 13,
+      "cpuRows": 192,
+      "wallMs": 0.0836,
+      "workerMs": 0.0354,
+      "shaderMs": 0.01612
+    },
+    {
+      "round": 13,
+      "cpuRows": 96,
+      "wallMs": 0.0852,
+      "workerMs": 0.0316,
+      "shaderMs": 0.01772
+    },
+    {
+      "round": 13,
+      "cpuRows": 640,
+      "wallMs": 0.1171,
+      "workerMs": 0.0766,
+      "shaderMs": 0.00988
+    },
+    {
+      "round": 13,
+      "cpuRows": 128,
+      "wallMs": 0.0879,
+      "workerMs": 0.0333,
+      "shaderMs": 0.01752
+    },
+    {
+      "round": 13,
+      "cpuRows": 896,
+      "wallMs": 0.1381,
+      "workerMs": 0.0952,
+      "shaderMs": 0.00668
+    },
+    {
+      "round": 13,
+      "cpuRows": 160,
+      "wallMs": 0.1127,
+      "workerMs": 0.0531,
+      "shaderMs": 0.01656
+    },
+    {
+      "round": 13,
+      "cpuRows": 1024,
+      "wallMs": 0.1689,
+      "workerMs": 0.1235,
+      "shaderMs": 0.00484
+    },
+    {
+      "round": 13,
+      "cpuRows": 256,
+      "wallMs": 0.0897,
+      "workerMs": 0.0373,
+      "shaderMs": 0.01584
+    },
+    {
+      "round": 13,
+      "cpuRows": 32,
+      "wallMs": 0.0888,
+      "workerMs": 0.0244,
+      "shaderMs": 0.0184
+    },
+    {
+      "round": 13,
+      "cpuRows": 224,
+      "wallMs": 0.0901,
+      "workerMs": 0.0558,
+      "shaderMs": 0.0158
+    },
+    {
+      "round": 13,
+      "cpuRows": 512,
+      "wallMs": 0.1128,
+      "workerMs": 0.0727,
+      "shaderMs": 0.0118
+    },
+    {
+      "round": 13,
+      "cpuRows": 384,
+      "wallMs": 0.1019,
+      "workerMs": 0.061,
+      "shaderMs": 0.01368
+    },
+    {
+      "round": 13,
+      "cpuRows": 1280,
+      "wallMs": 0.1377,
+      "workerMs": 0.133,
+      "shaderMs": null
+    },
+    {
+      "round": 13,
+      "cpuRows": 1152,
+      "wallMs": 0.1863,
+      "workerMs": 0.1167,
+      "shaderMs": 0.00252
+    },
+    {
+      "round": 14,
+      "cpuRows": 224,
+      "wallMs": 0.0957,
+      "workerMs": 0.0391,
+      "shaderMs": 0.016
+    },
+    {
+      "round": 14,
+      "cpuRows": 640,
+      "wallMs": 0.1201,
+      "workerMs": 0.0776,
+      "shaderMs": 0.00984
+    },
+    {
+      "round": 14,
+      "cpuRows": 32,
+      "wallMs": 0.0888,
+      "workerMs": 0.0224,
+      "shaderMs": 0.01824
+    },
+    {
+      "round": 14,
+      "cpuRows": 1280,
+      "wallMs": 0.1353,
+      "workerMs": 0.1307,
+      "shaderMs": null
+    },
+    {
+      "round": 14,
+      "cpuRows": 1024,
+      "wallMs": 0.1642,
+      "workerMs": 0.1127,
+      "shaderMs": 0.0048
+    },
+    {
+      "round": 14,
+      "cpuRows": 512,
+      "wallMs": 0.1062,
+      "workerMs": 0.0622,
+      "shaderMs": 0.01188
+    },
+    {
+      "round": 14,
+      "cpuRows": 192,
+      "wallMs": 0.1255,
+      "workerMs": 0.0479,
+      "shaderMs": 0.0162
+    },
+    {
+      "round": 14,
+      "cpuRows": 128,
+      "wallMs": 0.0957,
+      "workerMs": 0.0365,
+      "shaderMs": 0.01764
+    },
+    {
+      "round": 14,
+      "cpuRows": 384,
+      "wallMs": 0.1085,
+      "workerMs": 0.0631,
+      "shaderMs": 0.01368
+    },
+    {
+      "round": 14,
+      "cpuRows": 896,
+      "wallMs": 0.1359,
+      "workerMs": 0.0948,
+      "shaderMs": 0.00672
+    },
+    {
+      "round": 14,
+      "cpuRows": 96,
+      "wallMs": 0.0915,
+      "workerMs": 0.0298,
+      "shaderMs": 0.01776
+    },
+    {
+      "round": 14,
+      "cpuRows": 768,
+      "wallMs": 0.1275,
+      "workerMs": 0.0851,
+      "shaderMs": 0.00856
+    },
+    {
+      "round": 14,
+      "cpuRows": 64,
+      "wallMs": 0.0917,
+      "workerMs": 0.0268,
+      "shaderMs": 0.01824
+    },
+    {
+      "round": 14,
+      "cpuRows": 160,
+      "wallMs": 0.0976,
+      "workerMs": 0.0533,
+      "shaderMs": 0.01672
+    },
+    {
+      "round": 14,
+      "cpuRows": 553,
+      "wallMs": 0.1234,
+      "workerMs": 0.068,
+      "shaderMs": 0.01132
+    },
+    {
+      "round": 14,
+      "cpuRows": 0,
+      "wallMs": 0.0973,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 14,
+      "cpuRows": 1152,
+      "wallMs": 0.1596,
+      "workerMs": 0.1197,
+      "shaderMs": 0.00244
+    },
+    {
+      "round": 14,
+      "cpuRows": 256,
+      "wallMs": 0.0901,
+      "workerMs": 0.0362,
+      "shaderMs": 0.02276
+    },
+    {
+      "round": 15,
+      "cpuRows": 1280,
+      "wallMs": 0.1365,
+      "workerMs": 0.1322,
+      "shaderMs": null
+    },
+    {
+      "round": 15,
+      "cpuRows": 224,
+      "wallMs": 0.0937,
+      "workerMs": 0.0373,
+      "shaderMs": 0.01592
+    },
+    {
+      "round": 15,
+      "cpuRows": 640,
+      "wallMs": 0.1178,
+      "workerMs": 0.077,
+      "shaderMs": 0.00992
+    },
+    {
+      "round": 15,
+      "cpuRows": 384,
+      "wallMs": 0.1065,
+      "workerMs": 0.0627,
+      "shaderMs": 0.01352
+    },
+    {
+      "round": 15,
+      "cpuRows": 896,
+      "wallMs": 0.1762,
+      "workerMs": 0.1336,
+      "shaderMs": 0.0068
+    },
+    {
+      "round": 15,
+      "cpuRows": 256,
+      "wallMs": 0.158,
+      "workerMs": 0.0422,
+      "shaderMs": 0.01556
+    },
+    {
+      "round": 15,
+      "cpuRows": 512,
+      "wallMs": 0.15,
+      "workerMs": 0.0656,
+      "shaderMs": 0.01184
+    },
+    {
+      "round": 15,
+      "cpuRows": 64,
+      "wallMs": 0.1238,
+      "workerMs": 0.032,
+      "shaderMs": 0.01796
+    },
+    {
+      "round": 15,
+      "cpuRows": 160,
+      "wallMs": 0.1171,
+      "workerMs": 0.032,
+      "shaderMs": 0.01676
+    },
+    {
+      "round": 15,
+      "cpuRows": 553,
+      "wallMs": 0.1705,
+      "workerMs": 0.0955,
+      "shaderMs": 0.01132
+    },
+    {
+      "round": 15,
+      "cpuRows": 768,
+      "wallMs": 0.1566,
+      "workerMs": 0.0942,
+      "shaderMs": 0.0088
+    },
+    {
+      "round": 15,
+      "cpuRows": 96,
+      "wallMs": 0.1275,
+      "workerMs": 0.0367,
+      "shaderMs": 0.0176
+    },
+    {
+      "round": 15,
+      "cpuRows": 1024,
+      "wallMs": 0.262,
+      "workerMs": 0.1251,
+      "shaderMs": 0.00508
+    },
+    {
+      "round": 15,
+      "cpuRows": 128,
+      "wallMs": 0.1453,
+      "workerMs": 0.0345,
+      "shaderMs": 0.01756
+    },
+    {
+      "round": 15,
+      "cpuRows": 0,
+      "wallMs": 0.1099,
+      "workerMs": null,
+      "shaderMs": 0.01884
+    },
+    {
+      "round": 15,
+      "cpuRows": 32,
+      "wallMs": 0.0904,
+      "workerMs": 0.0267,
+      "shaderMs": 0.01856
+    },
+    {
+      "round": 15,
+      "cpuRows": 1152,
+      "wallMs": 0.2608,
+      "workerMs": 0.1282,
+      "shaderMs": 0.00248
+    },
+    {
+      "round": 15,
+      "cpuRows": 192,
+      "wallMs": 0.1637,
+      "workerMs": 0.0602,
+      "shaderMs": 0.01628
+    }
+  ],
+  "holdout": [
+    {
+      "round": 1,
+      "cpuRows": 0,
+      "wallMs": 0.2915,
+      "workerMs": null,
+      "shaderMs": 0.0886
+    },
+    {
+      "round": 1,
+      "cpuRows": 64,
+      "wallMs": 0.1735,
+      "workerMs": 0.09,
+      "shaderMs": 0.01984
+    },
+    {
+      "round": 1,
+      "cpuRows": 1280,
+      "wallMs": 0.1472,
+      "workerMs": 0.1424,
+      "shaderMs": null
+    },
+    {
+      "round": 2,
+      "cpuRows": 64,
+      "wallMs": 0.1381,
+      "workerMs": 0.0305,
+      "shaderMs": 0.01784
+    },
+    {
+      "round": 2,
+      "cpuRows": 0,
+      "wallMs": 0.1252,
+      "workerMs": null,
+      "shaderMs": 0.01984
+    },
+    {
+      "round": 2,
+      "cpuRows": 1280,
+      "wallMs": 0.1442,
+      "workerMs": 0.1379,
+      "shaderMs": null
+    },
+    {
+      "round": 3,
+      "cpuRows": 0,
+      "wallMs": 0.1278,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 3,
+      "cpuRows": 64,
+      "wallMs": 0.1084,
+      "workerMs": 0.0287,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 3,
+      "cpuRows": 1280,
+      "wallMs": 0.1399,
+      "workerMs": 0.1324,
+      "shaderMs": null
+    },
+    {
+      "round": 4,
+      "cpuRows": 64,
+      "wallMs": 0.1106,
+      "workerMs": 0.0275,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 4,
+      "cpuRows": 1280,
+      "wallMs": 0.1378,
+      "workerMs": 0.1328,
+      "shaderMs": null
+    },
+    {
+      "round": 4,
+      "cpuRows": 0,
+      "wallMs": 0.1022,
+      "workerMs": null,
+      "shaderMs": 0.01916
+    },
+    {
+      "round": 5,
+      "cpuRows": 0,
+      "wallMs": 0.1073,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 5,
+      "cpuRows": 1280,
+      "wallMs": 0.1322,
+      "workerMs": 0.1265,
+      "shaderMs": null
+    },
+    {
+      "round": 5,
+      "cpuRows": 64,
+      "wallMs": 0.1575,
+      "workerMs": 0.0349,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 6,
+      "cpuRows": 1280,
+      "wallMs": 0.1409,
+      "workerMs": 0.1349,
+      "shaderMs": null
+    },
+    {
+      "round": 6,
+      "cpuRows": 64,
+      "wallMs": 0.1196,
+      "workerMs": 0.0278,
+      "shaderMs": 0.01812
+    },
+    {
+      "round": 6,
+      "cpuRows": 0,
+      "wallMs": 0.1217,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 7,
+      "cpuRows": 64,
+      "wallMs": 0.0933,
+      "workerMs": 0.0306,
+      "shaderMs": 0.01812
+    },
+    {
+      "round": 7,
+      "cpuRows": 1280,
+      "wallMs": 0.1398,
+      "workerMs": 0.1346,
+      "shaderMs": null
+    },
+    {
+      "round": 7,
+      "cpuRows": 0,
+      "wallMs": 0.1086,
+      "workerMs": null,
+      "shaderMs": 0.019
+    },
+    {
+      "round": 8,
+      "cpuRows": 0,
+      "wallMs": 0.104,
+      "workerMs": null,
+      "shaderMs": 0.02708
+    },
+    {
+      "round": 8,
+      "cpuRows": 1280,
+      "wallMs": 0.1321,
+      "workerMs": 0.1269,
+      "shaderMs": null
+    },
+    {
+      "round": 8,
+      "cpuRows": 64,
+      "wallMs": 0.1008,
+      "workerMs": 0.053,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 9,
+      "cpuRows": 1280,
+      "wallMs": 0.1383,
+      "workerMs": 0.1334,
+      "shaderMs": null
+    },
+    {
+      "round": 9,
+      "cpuRows": 0,
+      "wallMs": 0.1066,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 9,
+      "cpuRows": 64,
+      "wallMs": 0.0859,
+      "workerMs": 0.0291,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 10,
+      "cpuRows": 1280,
+      "wallMs": 0.1378,
+      "workerMs": 0.1333,
+      "shaderMs": null
+    },
+    {
+      "round": 10,
+      "cpuRows": 64,
+      "wallMs": 0.0957,
+      "workerMs": 0.0266,
+      "shaderMs": 0.01804
+    },
+    {
+      "round": 10,
+      "cpuRows": 0,
+      "wallMs": 0.0932,
+      "workerMs": null,
+      "shaderMs": 0.01872
+    },
+    {
+      "round": 11,
+      "cpuRows": 0,
+      "wallMs": 0.0931,
+      "workerMs": null,
+      "shaderMs": 0.01872
+    },
+    {
+      "round": 11,
+      "cpuRows": 64,
+      "wallMs": 0.0893,
+      "workerMs": 0.0277,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 11,
+      "cpuRows": 1280,
+      "wallMs": 0.131,
+      "workerMs": 0.1266,
+      "shaderMs": null
+    },
+    {
+      "round": 12,
+      "cpuRows": 0,
+      "wallMs": 0.1041,
+      "workerMs": null,
+      "shaderMs": 0.01884
+    },
+    {
+      "round": 12,
+      "cpuRows": 1280,
+      "wallMs": 0.1375,
+      "workerMs": 0.1329,
+      "shaderMs": null
+    },
+    {
+      "round": 12,
+      "cpuRows": 64,
+      "wallMs": 0.0986,
+      "workerMs": 0.0295,
+      "shaderMs": 0.01808
+    },
+    {
+      "round": 13,
+      "cpuRows": 1280,
+      "wallMs": 0.1485,
+      "workerMs": 0.1436,
+      "shaderMs": null
+    },
+    {
+      "round": 13,
+      "cpuRows": 64,
+      "wallMs": 0.1012,
+      "workerMs": 0.0252,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 13,
+      "cpuRows": 0,
+      "wallMs": 0.1015,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 14,
+      "cpuRows": 1280,
+      "wallMs": 0.1387,
+      "workerMs": 0.1343,
+      "shaderMs": null
+    },
+    {
+      "round": 14,
+      "cpuRows": 64,
+      "wallMs": 0.1011,
+      "workerMs": 0.0302,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 14,
+      "cpuRows": 0,
+      "wallMs": 0.1007,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 15,
+      "cpuRows": 0,
+      "wallMs": 0.1168,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 15,
+      "cpuRows": 64,
+      "wallMs": 0.0878,
+      "workerMs": 0.0293,
+      "shaderMs": 0.01796
+    },
+    {
+      "round": 15,
+      "cpuRows": 1280,
+      "wallMs": 0.1368,
+      "workerMs": 0.1321,
+      "shaderMs": null
+    },
+    {
+      "round": 16,
+      "cpuRows": 64,
+      "wallMs": 0.1284,
+      "workerMs": 0.0796,
+      "shaderMs": 0.01824
+    },
+    {
+      "round": 16,
+      "cpuRows": 0,
+      "wallMs": 0.1304,
+      "workerMs": null,
+      "shaderMs": 0.02212
+    },
+    {
+      "round": 16,
+      "cpuRows": 1280,
+      "wallMs": 0.1507,
+      "workerMs": 0.1424,
+      "shaderMs": null
+    },
+    {
+      "round": 17,
+      "cpuRows": 0,
+      "wallMs": 0.1479,
+      "workerMs": null,
+      "shaderMs": 0.01904
+    },
+    {
+      "round": 17,
+      "cpuRows": 64,
+      "wallMs": 0.1318,
+      "workerMs": 0.0549,
+      "shaderMs": 0.018
+    },
+    {
+      "round": 17,
+      "cpuRows": 1280,
+      "wallMs": 0.1403,
+      "workerMs": 0.1343,
+      "shaderMs": null
+    },
+    {
+      "round": 18,
+      "cpuRows": 64,
+      "wallMs": 0.1057,
+      "workerMs": 0.0279,
+      "shaderMs": 0.01796
+    },
+    {
+      "round": 18,
+      "cpuRows": 0,
+      "wallMs": 0.1035,
+      "workerMs": null,
+      "shaderMs": 0.01948
+    },
+    {
+      "round": 18,
+      "cpuRows": 1280,
+      "wallMs": 0.1385,
+      "workerMs": 0.1334,
+      "shaderMs": null
+    },
+    {
+      "round": 19,
+      "cpuRows": 1280,
+      "wallMs": 0.1394,
+      "workerMs": 0.1348,
+      "shaderMs": null
+    },
+    {
+      "round": 19,
+      "cpuRows": 64,
+      "wallMs": 0.102,
+      "workerMs": 0.0264,
+      "shaderMs": 0.01828
+    },
+    {
+      "round": 19,
+      "cpuRows": 0,
+      "wallMs": 0.1125,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 20,
+      "cpuRows": 64,
+      "wallMs": 0.0887,
+      "workerMs": 0.0267,
+      "shaderMs": 0.01792
+    },
+    {
+      "round": 20,
+      "cpuRows": 0,
+      "wallMs": 0.0885,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 20,
+      "cpuRows": 1280,
+      "wallMs": 0.1339,
+      "workerMs": 0.1287,
+      "shaderMs": null
+    },
+    {
+      "round": 21,
+      "cpuRows": 1280,
+      "wallMs": 0.1322,
+      "workerMs": 0.1275,
+      "shaderMs": null
+    },
+    {
+      "round": 21,
+      "cpuRows": 64,
+      "wallMs": 0.1391,
+      "workerMs": 0.0489,
+      "shaderMs": 0.01784
+    },
+    {
+      "round": 21,
+      "cpuRows": 0,
+      "wallMs": 0.0972,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 22,
+      "cpuRows": 64,
+      "wallMs": 0.0953,
+      "workerMs": 0.0279,
+      "shaderMs": 0.01804
+    },
+    {
+      "round": 22,
+      "cpuRows": 0,
+      "wallMs": 0.0963,
+      "workerMs": null,
+      "shaderMs": 0.01904
+    },
+    {
+      "round": 22,
+      "cpuRows": 1280,
+      "wallMs": 0.1385,
+      "workerMs": 0.1341,
+      "shaderMs": null
+    },
+    {
+      "round": 23,
+      "cpuRows": 0,
+      "wallMs": 0.1009,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 23,
+      "cpuRows": 1280,
+      "wallMs": 0.1374,
+      "workerMs": 0.1334,
+      "shaderMs": null
+    },
+    {
+      "round": 23,
+      "cpuRows": 64,
+      "wallMs": 0.105,
+      "workerMs": 0.0268,
+      "shaderMs": 0.018
+    },
+    {
+      "round": 24,
+      "cpuRows": 0,
+      "wallMs": 0.101,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 24,
+      "cpuRows": 64,
+      "wallMs": 0.0851,
+      "workerMs": 0.025,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 24,
+      "cpuRows": 1280,
+      "wallMs": 0.1378,
+      "workerMs": 0.1328,
+      "shaderMs": null
+    },
+    {
+      "round": 25,
+      "cpuRows": 64,
+      "wallMs": 0.098,
+      "workerMs": 0.0266,
+      "shaderMs": 0.01804
+    },
+    {
+      "round": 25,
+      "cpuRows": 1280,
+      "wallMs": 0.1375,
+      "workerMs": 0.1327,
+      "shaderMs": null
+    },
+    {
+      "round": 25,
+      "cpuRows": 0,
+      "wallMs": 0.1005,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 26,
+      "cpuRows": 0,
+      "wallMs": 0.0934,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 26,
+      "cpuRows": 1280,
+      "wallMs": 0.139,
+      "workerMs": 0.1345,
+      "shaderMs": null
+    },
+    {
+      "round": 26,
+      "cpuRows": 64,
+      "wallMs": 0.1008,
+      "workerMs": 0.0281,
+      "shaderMs": 0.01824
+    },
+    {
+      "round": 27,
+      "cpuRows": 0,
+      "wallMs": 0.0978,
+      "workerMs": null,
+      "shaderMs": 0.022
+    },
+    {
+      "round": 27,
+      "cpuRows": 1280,
+      "wallMs": 0.1408,
+      "workerMs": 0.1353,
+      "shaderMs": null
+    },
+    {
+      "round": 27,
+      "cpuRows": 64,
+      "wallMs": 0.0975,
+      "workerMs": 0.0273,
+      "shaderMs": 0.01788
+    },
+    {
+      "round": 28,
+      "cpuRows": 1280,
+      "wallMs": 0.1371,
+      "workerMs": 0.1326,
+      "shaderMs": null
+    },
+    {
+      "round": 28,
+      "cpuRows": 64,
+      "wallMs": 0.0969,
+      "workerMs": 0.0259,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 28,
+      "cpuRows": 0,
+      "wallMs": 0.0936,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 29,
+      "cpuRows": 0,
+      "wallMs": 0.0911,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 29,
+      "cpuRows": 1280,
+      "wallMs": 0.138,
+      "workerMs": 0.1333,
+      "shaderMs": null
+    },
+    {
+      "round": 29,
+      "cpuRows": 64,
+      "wallMs": 0.0929,
+      "workerMs": 0.0269,
+      "shaderMs": 0.018
+    },
+    {
+      "round": 30,
+      "cpuRows": 1280,
+      "wallMs": 0.1389,
+      "workerMs": 0.1345,
+      "shaderMs": null
+    },
+    {
+      "round": 30,
+      "cpuRows": 64,
+      "wallMs": 0.0926,
+      "workerMs": 0.0261,
+      "shaderMs": 0.01812
+    },
+    {
+      "round": 30,
+      "cpuRows": 0,
+      "wallMs": 0.0974,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 31,
+      "cpuRows": 1280,
+      "wallMs": 0.1354,
+      "workerMs": 0.1307,
+      "shaderMs": null
+    },
+    {
+      "round": 31,
+      "cpuRows": 64,
+      "wallMs": 0.0972,
+      "workerMs": 0.0263,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 31,
+      "cpuRows": 0,
+      "wallMs": 0.0953,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 32,
+      "cpuRows": 0,
+      "wallMs": 0.0921,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 32,
+      "cpuRows": 64,
+      "wallMs": 0.0856,
+      "workerMs": 0.0276,
+      "shaderMs": 0.01844
+    },
+    {
+      "round": 32,
+      "cpuRows": 1280,
+      "wallMs": 0.1371,
+      "workerMs": 0.1327,
+      "shaderMs": null
+    },
+    {
+      "round": 33,
+      "cpuRows": 64,
+      "wallMs": 0.0951,
+      "workerMs": 0.0262,
+      "shaderMs": 0.01808
+    },
+    {
+      "round": 33,
+      "cpuRows": 0,
+      "wallMs": 0.1502,
+      "workerMs": null,
+      "shaderMs": 0.01904
+    },
+    {
+      "round": 33,
+      "cpuRows": 1280,
+      "wallMs": 0.1536,
+      "workerMs": 0.1433,
+      "shaderMs": null
+    },
+    {
+      "round": 34,
+      "cpuRows": 64,
+      "wallMs": 0.1644,
+      "workerMs": 0.066,
+      "shaderMs": 0.01812
+    },
+    {
+      "round": 34,
+      "cpuRows": 1280,
+      "wallMs": 0.1375,
+      "workerMs": 0.133,
+      "shaderMs": null
+    },
+    {
+      "round": 34,
+      "cpuRows": 0,
+      "wallMs": 0.1294,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 35,
+      "cpuRows": 0,
+      "wallMs": 0.1074,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 35,
+      "cpuRows": 1280,
+      "wallMs": 0.1332,
+      "workerMs": 0.1283,
+      "shaderMs": null
+    },
+    {
+      "round": 35,
+      "cpuRows": 64,
+      "wallMs": 0.1005,
+      "workerMs": 0.0268,
+      "shaderMs": 0.01812
+    },
+    {
+      "round": 36,
+      "cpuRows": 1280,
+      "wallMs": 0.14,
+      "workerMs": 0.1353,
+      "shaderMs": null
+    },
+    {
+      "round": 36,
+      "cpuRows": 64,
+      "wallMs": 0.0957,
+      "workerMs": 0.0286,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 36,
+      "cpuRows": 0,
+      "wallMs": 0.0937,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 37,
+      "cpuRows": 64,
+      "wallMs": 0.0961,
+      "workerMs": 0.0261,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 37,
+      "cpuRows": 1280,
+      "wallMs": 0.1339,
+      "workerMs": 0.1278,
+      "shaderMs": null
+    },
+    {
+      "round": 37,
+      "cpuRows": 0,
+      "wallMs": 0.1045,
+      "workerMs": null,
+      "shaderMs": 0.01908
+    },
+    {
+      "round": 38,
+      "cpuRows": 64,
+      "wallMs": 0.0868,
+      "workerMs": 0.0281,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 38,
+      "cpuRows": 1280,
+      "wallMs": 0.1471,
+      "workerMs": 0.142,
+      "shaderMs": null
+    },
+    {
+      "round": 38,
+      "cpuRows": 0,
+      "wallMs": 0.0995,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 39,
+      "cpuRows": 0,
+      "wallMs": 0.0988,
+      "workerMs": null,
+      "shaderMs": 0.0256
+    },
+    {
+      "round": 39,
+      "cpuRows": 1280,
+      "wallMs": 0.1396,
+      "workerMs": 0.1347,
+      "shaderMs": null
+    },
+    {
+      "round": 39,
+      "cpuRows": 64,
+      "wallMs": 0.0914,
+      "workerMs": 0.0276,
+      "shaderMs": 0.01808
+    },
+    {
+      "round": 40,
+      "cpuRows": 0,
+      "wallMs": 0.0918,
+      "workerMs": null,
+      "shaderMs": 0.019
+    },
+    {
+      "round": 40,
+      "cpuRows": 1280,
+      "wallMs": 0.1323,
+      "workerMs": 0.1281,
+      "shaderMs": null
+    },
+    {
+      "round": 40,
+      "cpuRows": 64,
+      "wallMs": 0.0929,
+      "workerMs": 0.0272,
+      "shaderMs": 0.0182
+    },
+    {
+      "round": 41,
+      "cpuRows": 64,
+      "wallMs": 0.0861,
+      "workerMs": 0.0262,
+      "shaderMs": 0.01796
+    },
+    {
+      "round": 41,
+      "cpuRows": 0,
+      "wallMs": 0.0911,
+      "workerMs": null,
+      "shaderMs": 0.01876
+    },
+    {
+      "round": 41,
+      "cpuRows": 1280,
+      "wallMs": 0.137,
+      "workerMs": 0.1327,
+      "shaderMs": null
+    },
+    {
+      "round": 42,
+      "cpuRows": 1280,
+      "wallMs": 0.1372,
+      "workerMs": 0.1331,
+      "shaderMs": null
+    },
+    {
+      "round": 42,
+      "cpuRows": 0,
+      "wallMs": 0.0979,
+      "workerMs": null,
+      "shaderMs": 0.01888
+    },
+    {
+      "round": 42,
+      "cpuRows": 64,
+      "wallMs": 0.0857,
+      "workerMs": 0.0263,
+      "shaderMs": 0.01828
+    },
+    {
+      "round": 43,
+      "cpuRows": 0,
+      "wallMs": 0.0932,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 43,
+      "cpuRows": 1280,
+      "wallMs": 0.1372,
+      "workerMs": 0.1326,
+      "shaderMs": null
+    },
+    {
+      "round": 43,
+      "cpuRows": 64,
+      "wallMs": 0.1017,
+      "workerMs": 0.028,
+      "shaderMs": 0.01804
+    },
+    {
+      "round": 44,
+      "cpuRows": 0,
+      "wallMs": 0.0972,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 44,
+      "cpuRows": 1280,
+      "wallMs": 0.1324,
+      "workerMs": 0.1277,
+      "shaderMs": null
+    },
+    {
+      "round": 44,
+      "cpuRows": 64,
+      "wallMs": 0.0916,
+      "workerMs": 0.0276,
+      "shaderMs": 0.01808
+    },
+    {
+      "round": 45,
+      "cpuRows": 64,
+      "wallMs": 0.0851,
+      "workerMs": 0.0276,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 45,
+      "cpuRows": 0,
+      "wallMs": 0.095,
+      "workerMs": null,
+      "shaderMs": 0.01912
+    },
+    {
+      "round": 45,
+      "cpuRows": 1280,
+      "wallMs": 0.1402,
+      "workerMs": 0.1355,
+      "shaderMs": null
+    },
+    {
+      "round": 46,
+      "cpuRows": 0,
+      "wallMs": 0.1,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    },
+    {
+      "round": 46,
+      "cpuRows": 1280,
+      "wallMs": 0.1449,
+      "workerMs": 0.1402,
+      "shaderMs": null
+    },
+    {
+      "round": 46,
+      "cpuRows": 64,
+      "wallMs": 0.0905,
+      "workerMs": 0.027,
+      "shaderMs": 0.01816
+    },
+    {
+      "round": 47,
+      "cpuRows": 1280,
+      "wallMs": 0.1417,
+      "workerMs": 0.1368,
+      "shaderMs": null
+    },
+    {
+      "round": 47,
+      "cpuRows": 64,
+      "wallMs": 0.0946,
+      "workerMs": 0.0261,
+      "shaderMs": 0.0206
+    },
+    {
+      "round": 47,
+      "cpuRows": 0,
+      "wallMs": 0.0986,
+      "workerMs": null,
+      "shaderMs": 0.0188
+    },
+    {
+      "round": 48,
+      "cpuRows": 64,
+      "wallMs": 0.0839,
+      "workerMs": 0.0273,
+      "shaderMs": 0.018
+    },
+    {
+      "round": 48,
+      "cpuRows": 0,
+      "wallMs": 0.0896,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 48,
+      "cpuRows": 1280,
+      "wallMs": 0.1333,
+      "workerMs": 0.1285,
+      "shaderMs": null
+    },
+    {
+      "round": 49,
+      "cpuRows": 1280,
+      "wallMs": 0.133,
+      "workerMs": 0.1289,
+      "shaderMs": null
+    },
+    {
+      "round": 49,
+      "cpuRows": 0,
+      "wallMs": 0.1003,
+      "workerMs": null,
+      "shaderMs": 0.01892
+    },
+    {
+      "round": 49,
+      "cpuRows": 64,
+      "wallMs": 0.088,
+      "workerMs": 0.0277,
+      "shaderMs": 0.0178
+    },
+    {
+      "round": 50,
+      "cpuRows": 0,
+      "wallMs": 0.0924,
+      "workerMs": null,
+      "shaderMs": 0.01884
+    },
+    {
+      "round": 50,
+      "cpuRows": 1280,
+      "wallMs": 0.1396,
+      "workerMs": 0.1349,
+      "shaderMs": null
+    },
+    {
+      "round": 50,
+      "cpuRows": 64,
+      "wallMs": 0.125,
+      "workerMs": 0.0388,
+      "shaderMs": 0.01832
+    },
+    {
+      "round": 51,
+      "cpuRows": 64,
+      "wallMs": 0.1521,
+      "workerMs": 0.0295,
+      "shaderMs": 0.01836
+    },
+    {
+      "round": 51,
+      "cpuRows": 1280,
+      "wallMs": 0.1535,
+      "workerMs": 0.1467,
+      "shaderMs": null
+    },
+    {
+      "round": 51,
+      "cpuRows": 0,
+      "wallMs": 0.1351,
+      "workerMs": null,
+      "shaderMs": 0.01896
+    }
+  ]
+}

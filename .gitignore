@@ -1,0 +1,11 @@
+bin/
+obj/
+artifacts/
+reports/
+*.gguf
+*.ggml
+*.user
+.vs/
+*.log
+*.local.*
+*.suo

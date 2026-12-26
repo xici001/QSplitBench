@@ -1,0 +1,33 @@
+name: Verify kernels
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build src/Cli -c Release
+      - run: dotnet run --project src/Cli -c Release --no-build -- selftest
+      - name: Exercise CPU fallback
+        run: dotnet run --project src/Cli -c Release --no-build -- selftest
+        env:
+          DOTNET_EnableAVX2: '0'
+      - name: Compile WPF desktop
+        if: runner.os == 'Windows'
+        run: dotnet build src/Desktop -c Release
+      - name: Validate HLSL with Direct3D WARP
+        if: runner.os == 'Windows'
+        run: dotnet run --project src/Cli -c Release --no-build -- selftest --warp
+      - name: Audit published timing samples
+        run: python tests/audit.py

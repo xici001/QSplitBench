@@ -1,0 +1,18 @@
+QSplitBench 1.0.0     /     Windows x64
+
+完整解压后打开 QSplitBench.exe，请保留随附的 DLL。
+默认使用内置矩阵，直接点击「开始测试」。也可以切换到本地 GGUF，选择一层权重。
+折线图显示搜索阶段的耗时。卡片显示独立复测的中位耗时和 P95。
+加速比大于 1 表示本次混合方案中位耗时更短。只有达到保守门槛才会推荐协同。
+这是单矩阵微基准，不能把比例直接套用到推理软件的模型分层参数。
+建议先暂停其他密集运算。程序支持导出 JSON、CSV 和 PNG，不联网。
+命令行程序为 qsplit.exe，在 PowerShell 中运行 .\qsplit.exe --help
+
+Extract the entire ZIP. Keep the DLL files next to QSplitBench.exe.
+Click Run benchmark for a built-in matrix or select a tensor from a local GGUF file.
+Charts show the search, cards show holdout medians and P95. A speedup above 1 means
+the mixed path had a lower median. A separate stability rule controls the recommendation.
+This is a single matrix test. A row percentage is not a layer-offload setting.
+Use .\qsplit.exe --help for command-line options. No GPU workload runs until you start a test.
+
+https://github.com/xici001/QSplitBench
